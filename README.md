@@ -18,7 +18,3 @@ pip install -r requirements.txt
 jupyter notebook notebooks/decision_trees_rf.ipynb
 ```
 
-Notes
-
-- Graphviz system binary may be required to render `.dot` files. On Windows, install Graphviz from https://graphviz.org/download/ and add it to your PATH.
-- The notebook uses `load_breast_cancer` for classification and `fetch_california_housing` for regression.
